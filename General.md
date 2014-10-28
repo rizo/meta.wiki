@@ -1,1 +1,5 @@
 - The unquote operator `•` in Metaphor is used for macro unquoting and string interpolation.
+- Candidates for the unquote operator:
+    - `~`: Clojure, Lisp.
+    - `$`: Julia, Haskell, Perl, Scala.
+    - `#`: Ruby, CoffeScript.
