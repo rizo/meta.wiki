@@ -14,6 +14,12 @@
     - `` ` `` - Clojure, Lisp.
     - `~`
 
+## Argument Packing/Unpacking
+
+- `*args` – Python
+- `&args` – Clojure
+- `...args` – ECMA 6
+- `args...` – Julia
 
 ## Symbols
 
