@@ -4,4 +4,5 @@
     - `$`: Julia, Haskell, Perl, Scala.
     - `#`: Ruby, CoffeScript.
     - `%`: Ruby, Python.
+    - `\`: Swift.
     - `!`
