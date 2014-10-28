@@ -1,5 +1,5 @@
-- The unquote operator `•` in Metaphor is used for macro unquoting and string interpolation.
-- The quote operator `•` in Metaphor is used for macro quoting and symbols identification.
+- The **unquote** operator `•` in Metaphor is used for macro unquoting and string interpolation.
+- The **quote** operator `•` in Metaphor is used for macro quoting and symbols identification. The symbol operator may also be used to introduce keyword arguments.
 - Candidates for the unquote operator:
     - `~`: Clojure, Lisp.
     - `$`: Julia, Haskell, Perl, Scala.
