@@ -8,6 +8,7 @@
     - `\`: Swift.
     - `!`
 - Candidates for the quote operator:
+    - `:`: Lisp, Ruby (conflicts with the type annotation operator).
     - `#`: Smalltalk
     - `` ` ``: Clojure, Lisp.
     - `~`
