@@ -13,6 +13,7 @@
     - `#` - Smalltalk
     - `` ` `` - Clojure, Lisp.
     - `~`
+- Many functions can be run in compile-time. To evaluate an expression in compile-time `!` operator can be used. ``print `factorial 5`` will calculate factorial in run-time, while ``print `factorial! 5`` will perform the calculation in compile-time and print precomputed `120` in run-time.
 
 ## Argument Packing/Unpacking
 
@@ -27,5 +28,3 @@
     - In SML `#`, when prefixed to a field name, becomes a projection function.
     - In mathematics is used for set cardinality, _i.e._, size.
     - In Smalltalk `#` is used to denote symbols.
-
-
