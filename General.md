@@ -45,5 +45,11 @@
 -- Now, what if we want to extract a range of indices from the list?
 -> numbers [5 .. # - 10]
  = [7, 8, 9] : [int]
--- Notice how first we use a simple integer value `3` to get the element and then use a range with dynamically applied length. This is possible because `numbers` is actually a polymorphic function that can be used with integer keys or lists of integer keys.
+-- Notice how first we use a simple integer key `3` to get the element
+-- and then use a range with dynamically applied length `# - 10`.
+-- This is possible because `numbers` is actually a polymorphic function
+-- that can be used with integer keys or lists of integer keys.
+-- Lets put it all together to see how nested access is possible too:
+-> [2 .. 20] [5 .. # - 10] 2
+ = 9
 ```
