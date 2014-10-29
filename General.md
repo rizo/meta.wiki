@@ -28,3 +28,22 @@
     - In SML `#`, when prefixed to a field name, becomes a projection function.
     - In mathematics is used for set cardinality, _i.e._, size.
     - In Smalltalk `#` is used to denote symbols.
+
+## Collection Operations
+
+
+```haskell
+-- Lets create a list of numbers.
+-> numbers = [2 .. 20]
+ = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] : [int]
+-- Using `#` we can see the length of the list.
+-> # numbers
+ = 18 : int
+-- We can get the third element!
+-> numbers 3
+ = 5
+-- Now, what if we want to extract a range of indices from the list?
+-> numbers [5 .. # - 10]
+ = [7, 8, 9] : [int]
+-- Notice how first we use a simple integer value `3` to get the element and then use a range with dynamically applied length. This is possible because `numbers` is actually a polymorphic function that can be used with integer keys or lists of integer keys.
+```
