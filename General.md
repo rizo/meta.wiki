@@ -1,6 +1,6 @@
 - Operators are functions: `2 + 2` is equivalent to `(+ 2 2)`.
-- The **unquote** operator `•` in Metaphor is used for macro unquoting and string interpolation.
-- The **quote** operator `•` in Metaphor is used for macro quoting and symbols identification. The symbol operator may also be used to introduce keyword arguments.
+- The **unquote** operator `•` in Metaphor is used for _macro unquoting_ and _string interpolation_.
+- The **quote** operator `•` in Metaphor is used for _macro quoting_ and _symbols identification_. The symbol operator may also be used to introduce keyword arguments.
 - Candidates for the unquote and string interpolation operator:
     - `~` - Clojure, Lisp.
     - `$` - Julia, Haskell, Perl, Scala.
