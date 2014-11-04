@@ -7,3 +7,7 @@
 | `~ x`       | Code operator.                |
 
 
+
+## References
+
+- [Element-wise (or pointwise) operations notation?](http://math.stackexchange.com/questions/20412/element-wise-or-pointwise-operations-notation)
