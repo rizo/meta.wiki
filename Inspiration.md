@@ -4,3 +4,4 @@
 - [OCaml]()
 - [Haskell]()
 - [Clojure]()
+- [Pure](http://puredocs.bitbucket.org)
