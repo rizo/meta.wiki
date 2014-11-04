@@ -29,6 +29,12 @@
     - In mathematics is used for set cardinality, _i.e._, size.
     - In Smalltalk `#` is used to denote symbols.
 
+- `!` - Bang
+    - Can be used to denote compile-time computations - macros.
+    - Can be a map operator: `(+ 5)! [1 .. 5]`.
+    - Can be used to force a lazy value.
+
+
 ## Collection Operations
 
 
