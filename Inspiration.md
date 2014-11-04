@@ -5,3 +5,4 @@
 - [Haskell]()
 - [Clojure]()
 - [Pure](http://puredocs.bitbucket.org)
+- [Wart](https://github.com/akkartik/wart/)
