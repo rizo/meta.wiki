@@ -1,12 +1,12 @@
-| Symbols           | Meaning                            |
-|------------------:|------------------------------------|
-| `# x`, `|x|`      | Collection length.                 |
-| `f: x`, ``f ` x`` | Function application.              |
-| ``a = x``         | Pattern binding (assignment).      |
-| `x :: t`, `x : t` | Explicit type annotation.          |
-| `(a, b)`          | Tuple constructor.                 |
-| `` `x``, `~ x`     | Code operator.                     |
-| `x => f`          | Reverse application. Monadic bind. |
+| Symbols            | Meaning                            |
+|-------------------:|------------------------------------|
+| `# x`, `|x|`       | Collection length.                 |
+| `f : x`, ``f ` x`` | Function application.              |
+| ``a = x``          | Pattern binding (assignment).      |
+| `x :: t`, `x : t`  | Explicit type annotation.          |
+| `(a, b)`           | Tuple constructor.                 |
+| `` `x``, `~x`      | Code operator.                     |
+| `x => f`           | Reverse application. Monadic bind. |
 
 
 - The motivation for choosing the `::` operator for type annotation instead of `:` has the following reasons:
