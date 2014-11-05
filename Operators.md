@@ -11,3 +11,4 @@
 ## References
 
 - [Element-wise (or pointwise) operations notation?](http://math.stackexchange.com/questions/20412/element-wise-or-pointwise-operations-notation)
+- [Pronounceable names for scalaz operators?](http://stackoverflow.com/questions/14472310/pronounceable-names-for-scalaz-operators)
