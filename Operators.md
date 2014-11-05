@@ -11,6 +11,11 @@
 
 - The motivation for choosing the `::` operator for type annotation instead of `:` has the following reasons:
   - For the inline type annotations it is easier to add `::` after the value, since the `:` would usually require parentheses around the annotation. Compare `2 + 5::Int` and `2 + (5 : Int)`.
+  - The `:` operator, used as explicit function application gives an interesting syntactic effect for definition of blocks.
+
+    div ~id "main-view" ~class "container fullscreen":
+        header ~classs "header-hero":
+            h1 "Hi. How are you feeling today?"
 
 
 ## References
