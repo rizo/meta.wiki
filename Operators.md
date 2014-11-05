@@ -3,6 +3,7 @@
 | `# x`       | Collection length.                 |
 | ``f ` x``   | Function application.              |
 | ``a = x``   | Pattern binding (assignment).      |
+| `x :: t`    | Explicit type annotation.          |
 | `a, b`      | Tuple constructor.                 |
 | `~ x`       | Code operator.                     |
 | `x => f`    | Reverse application. Monadic bind. |
