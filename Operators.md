@@ -17,8 +17,8 @@
 
     ```ruby
     render theme name =
-      div ~id "main-view" ~class "container fullscreen":
-        header ~class "%(theme)-header-hero":
+      div ~id = "main-view" ~class = "container fullscreen":
+        header ~class = "%(theme)-header-hero":
           h1 "Hi. How are you feeling today, %(name)?"
 
     render "clean-white" : request query name
