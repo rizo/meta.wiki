@@ -9,6 +9,8 @@
 | `x => f`    | Reverse application. Monadic bind. |
 
 
+- The motivation for choosing the `::` operator for type annotation instead of `:` has the following reasons:
+  - For the inline type annotations it is easier to add `::` after the value, since the `:` would usually require parentheses around the annotation. Compare `2 + 5::Int` and `2 + (5 : Int)`.
 
 
 ## References
