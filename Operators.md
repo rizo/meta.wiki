@@ -8,7 +8,7 @@
 | `` `x``, `~x`      | Code operator.                       |
 | `x => f`           | Reverse application. Monadic bind.   |
 | `x . f`, `x >| f`  | Function map. Monadic bind + return. |
-| `x >> f`, `x . f`  | Function composition.                |
+| `x . f`, `x << f`  | Function composition.                |
 
 
 - The motivation for choosing the `::` operator for type annotation instead of `:` has the following reasons:
