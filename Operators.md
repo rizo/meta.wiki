@@ -4,6 +4,7 @@
 | `f : x`, ``f ` x`` | Function application.                |
 | ``a = x``          | Pattern binding (assignment).        |
 | `x :: t`, `x : t`  | Explicit type annotation.            |
+| `[x & xs]`         | Sequence constructor.                |
 | `(a, b)`           | Tuple constructor.                   |
 | `` `x``, `~x`      | Code operator.                       |
 | `x => f`           | Reverse application. Monadic bind.   |
