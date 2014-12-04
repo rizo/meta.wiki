@@ -10,6 +10,9 @@
 | `x => f`               | Reverse application. Monadic bind.   |
 | `x . f`, `x >| f`      | Function map. Monadic bind + return. |
 | `x . f`, `x << f`      | Function composition.                |
+| `x!`                   | Implicitly unwrapped optional.       |
+
+- In the Swift programming language, a type followed by "!" denotes an "implicitly unwrapped optional", an option type where the compiler does not enforce safe unwrapping. The "!" operator "force unwraps" an option type, causing an error if it is nil. - Wikipedia.
 
 
 - The motivation for choosing the `::` operator for type annotation instead of `:` has the following reasons:
