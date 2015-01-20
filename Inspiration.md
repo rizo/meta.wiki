@@ -6,6 +6,7 @@
 - [OCaml]()
 - [Haskell]()
 - [Clojure]()
+- [merd](http://merd.sourceforge.net/)
 - [Pure](http://puredocs.bitbucket.org)
 - [Wart](https://github.com/akkartik/wart/)
 - [Luna](https://github.com/luna/luna)
