@@ -13,6 +13,7 @@
 - [Hue](https://github.com/rsms/hue)
 - [Roy](http://roy.brianmckenna.org/)
 - [Yeti](http://dot.planet.ee/yeti)
+- [mochi](https://github.com/i2y/mochi)
 
 
 ## Articles
