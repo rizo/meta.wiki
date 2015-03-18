@@ -4,6 +4,7 @@
 - [Arc]()
 - [Julia]()
 - [OCaml]()
+- [L](https://github.com/mlemerre/l-lang)
 - [Haskell]()
 - [Clojure]()
 - [merd](http://merd.sourceforge.net/)
